@@ -1,5 +1,13 @@
 # Delegate wedding post-production
 
-Choose between culling, color correction and retouching according to where your time goes. Send a representative sample and a finished gallery. Review the first delivery against the reference before expanding the scope. Agree on revisions and file handoff.
+## Choose the task
 
-[More SOLONSKI Journal guides](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
+Track where post-production time goes. A photographer who enjoys color work may delegate culling alone.
+
+## Review before handoff
+
+Share reference galleries and agree on what remains in your control. Review the first delivery before delegating the next wedding.
+
+## Related resources
+
+[Original SOLONSKI Journal](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
