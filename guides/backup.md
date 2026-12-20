@@ -1,5 +1,13 @@
 # Verify a wedding photo backup
 
-Keep multiple copies on separate storage and include an off-site copy. Compare file counts and use checksums where available. Restore a small sample to a separate location and open the files. Keep the source until the backup has been verified.
+## Verify a restore
 
-[More SOLONSKI Journal guides](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
+Copy the originals to separate storage and keep an off-site copy. Compare counts and checksums if available.
+
+## Review before handoff
+
+Restore a sample into a new folder and open it. A successful copy dialog alone does not prove recoverability.
+
+## Related resources
+
+[Original SOLONSKI Journal](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
