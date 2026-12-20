@@ -1,5 +1,13 @@
 # Estimate wedding editing costs
 
-List the number of source frames and expected delivered images. Ask whether pricing covers culling, color correction, detailed retouching or a combination. Compare the quote with your own time and include revision and transfer time. Use actual quotes for budgeting.
+## Build a comparable quote
 
-[More SOLONSKI Journal guides](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
+Record source and delivered frame counts. Ask whether selection, color and detailed retouching are included.
+
+## Review before handoff
+
+Multiply the quoted per-image rate by the agreed image count and add fixed fees. Compare the total with the value of your own time.
+
+## Related resources
+
+[Original SOLONSKI Journal](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
