@@ -1,5 +1,13 @@
 # Prepare a Lightroom Classic catalog
 
-Confirm which catalog contains the edits. In Lightroom Classic use File > Export as Catalog for the selected photos. Decide whether the recipient needs negatives or Smart Previews and verify the export on a copy. Keep the original catalog and image files backed up.
+## Choose the transfer format
 
-[More SOLONSKI Journal guides](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
+Use File > Export as Catalog for selected photos. Include negatives when the recipient needs original files. Smart Previews can support editing without connected originals.
+
+## Review before handoff
+
+Open a copy of the exported catalog and check edits and missing files. Adobe explains the options in its [Smart Previews guide](https://helpx.adobe.com/lightroom-classic/desktop/viewing-photos/lightroom-smart-previews.html).
+
+## Related resources
+
+[Original SOLONSKI Journal](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
