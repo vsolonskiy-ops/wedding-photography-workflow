@@ -20,3 +20,18 @@ Free resources from SOLONSKI, a wedding photo editing studio.
 - [Editing brief template](templates/editing-brief.md)
 
 [Editing services](https://solonski.com/packages/) · [Free test](https://solonski.com/free-test/)
+
+## Practical guides
+
+- [culling](guides/culling.md)
+- [color](guides/color.md)
+- [brief](guides/brief.md)
+- [backup](guides/backup.md)
+- [catalog](guides/catalog.md)
+- [outsourcing](guides/outsourcing.md)
+- [cost](guides/cost.md)
+- [cameras](guides/cameras.md)
+- [skin](guides/skin.md)
+- [delivery](guides/delivery.md)
+
+[Camera offset](tools/time-offset.html) · [Cost estimator](tools/editing-cost.html)
