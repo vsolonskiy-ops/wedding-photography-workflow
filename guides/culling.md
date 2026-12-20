@@ -1,5 +1,13 @@
 # Wedding culling workflow
 
-Separate technical rejects from storytelling choices. Review focus at a useful zoom and compare adjacent frames. Keep a second frame when expression or gesture adds something meaningful. Use a delivered gallery as the reference for duplicate density. Never delete originals during the first pass.
+## Start with a representative sequence
 
-[More SOLONSKI Journal guides](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
+Compare the wide, medium and close views of a moment. Keep meaningful changes in expression.
+
+## Review before handoff
+
+If two frames tell the same story, retain the sharper one. Check the delivered gallery for the photographer’s usual duplicate density.
+
+## Related resources
+
+[Original SOLONSKI Journal](https://solonski.com/blog/) · [Editing services](https://solonski.com/packages/)
